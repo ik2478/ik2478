@@ -43,7 +43,7 @@ public record Ik(
 
 | Project | What it is | Stack |
 | --- | --- | --- |
-| [**cloudcart**](https://github.com/ik2478/cloudcart) | E-commerce demo built and tested entirely on a laptop with the local AWS Emulator. [Read the write-up →](www.ikbuilds.dev/blog/cloudcart-on-aws-emulator/) | Spring Boot · React · DynamoDB · S3 |
+| [**cloudcart**](https://github.com/ik2478/cloudcart) | E-commerce demo built and tested entirely on a laptop with the local AWS Emulator. [Read the write-up →](https://ikbuilds.dev/blog/cloudcart-on-aws-emulator/) | Spring Boot · React · DynamoDB · S3 |
 | [**aws-react-for-github-action**](https://github.com/ik2478/aws-react-for-github-action) | Deploy AWS CloudFormation stacks from GitHub Actions | CloudFormation · GitHub Actions |
 | [**ik-builds-dev**](https://github.com/ik2478/ik-builds-dev) | Source for my site and blog, [ikbuilds.dev](https://ikbuilds.dev/) | Netlify |
 
@@ -56,7 +56,7 @@ public record Ik(
 - [Building an AWS App Without an AWS Account: CloudCart on AWS Emulator](https://ikbuilds.dev/blog/cloudcart-on-aws-emulator/)
 <!-- BLOG-POST-LIST:END -->
 
-➡️ [More posts on ikbuilds.dev](www.ikbuilds.dev/blog)
+➡️ [More posts on ikbuilds.dev](https://ikbuilds.dev/blog)
 
 ### `$ cat ~/speaking`
 
