@@ -50,6 +50,7 @@ public record Ik(
 ### `$ ls ~/blog`
 
 <!-- BLOG-POST-LIST:START -->
+- [Cloud Checkup, part 1: Turning my AWS migration lessons into an AI agent](https://ikbuilds.dev/blog/cloud-checkup-part-1/)
 - [From On-Prem to Cloud: 5 Practical Lessons Learnt After Migration](https://ikbuilds.dev/blog/on-prem-to-cloud-lessons/)
 - [KubeCon 2026: What I Learned About Running AI Agents on Kubernetes](https://ikbuilds.dev/blog/what-i-learned-at-kubecon/)
 - [Hello, world — welcome to ikbuilds.dev](https://ikbuilds.dev/blog/hello-world/)
