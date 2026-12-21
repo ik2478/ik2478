@@ -50,10 +50,10 @@ public record Ik(
 ### `$ ls ~/blog`
 
 <!-- BLOG-POST-LIST:START -->
-- [From On-Prem to Cloud: 5 Practical Lessons Learnt After Migration](www.ikbuilds.dev/blog/on-prem-to-cloud-lessons/)
-- [KubeCon 2026: What I Learned About Running AI Agents on Kubernetes](www.ikbuilds.dev/blog/what-i-learned-at-kubecon/)
-- [Hello, world — welcome to ikbuilds.dev](www.ikbuilds.dev/blog/hello-world/)
-- [Building an AWS App Without an AWS Account: CloudCart on AWS Emulator](www.ikbuilds.dev/blog/cloudcart-on-aws-emulator/)
+- [From On-Prem to Cloud: 5 Practical Lessons Learnt After Migration](https://ikbuilds.dev/blog/on-prem-to-cloud-lessons/)
+- [KubeCon 2026: What I Learned About Running AI Agents on Kubernetes](https://ikbuilds.dev/blog/what-i-learned-at-kubecon/)
+- [Hello, world — welcome to ikbuilds.dev](https://ikbuilds.dev/blog/hello-world/)
+- [Building an AWS App Without an AWS Account: CloudCart on AWS Emulator](https://ikbuilds.dev/blog/cloudcart-on-aws-emulator/)
 <!-- BLOG-POST-LIST:END -->
 
 ➡️ [More posts on ikbuilds.dev](www.ikbuilds.dev/blog)
