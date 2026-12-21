@@ -16,10 +16,10 @@ public record Ik(
 ) {}
 ```
 
-[![Website](https://img.shields.io/badge/ikbuilds.dev-000000?style=flat-square&logo=netlify&logoColor=white)](www.ikbuilds.dev/)
+[![Website](https://img.shields.io/badge/ikbuilds.dev-000000?style=flat-square&logo=netlify&logoColor=white)](https://www.ikbuilds.dev/)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/ik-egh1)
 [![X](https://img.shields.io/badge/@ikbuilds-000000?style=flat-square&logo=x&logoColor=white)](https://x.com/ikbuilds)
-[![RSS](https://img.shields.io/badge/RSS-FFA500?style=flat-square&logo=rss&logoColor=white)](www.ikbuilds.dev/rss.xml)
+[![RSS](https://img.shields.io/badge/RSS-FFA500?style=flat-square&logo=rss&logoColor=white)](https://www.ikbuilds.dev/rss.xml)
 
 ---
 
@@ -28,7 +28,7 @@ public record Ik(
 - 🔭 **Building:** cloud-native Java apps with Spring Boot on AWS
 - 🌱 **Learning:** running AI agents on Kubernetes
 - 💬 **Ask me about:** on-prem to AWS migrations, Spring Boot, CloudFormation, Kubernetes
-- 🎤 **Speaking:** open to meetups and conferences, [get in touch](www.ikbuilds.dev/about#contact)
+- 🎤 **Speaking:** open to meetups and conferences, [get in touch](https://www.ikbuilds.dev/about#contact)
 
 ### `$ ls ~/certifications`
 
