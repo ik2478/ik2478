@@ -65,7 +65,7 @@ public record Ik(
 | --- | --- | --- |
 | 🎤 | **Midwest AWS Community Day 2026**, Indianapolis, IN | From On-prem to Cloud: Practical Lessons Learnt After Migration · [▶️ Watch](https://youtube.com/watch?v=fed6zlrWL6A) |
 | 🎤 | **DMV AWS Community Day 2026**, Arlington, VA | From On-prem to Cloud: Practical Lessons Learnt After Migration · [▶️ Watch](https://youtube.com/watch?v=Xcbi5VADpO8) |
-| 🎟️ | **KubeCon + CloudNativeCon NA 2026**, Salt Lake City, UT | Attendee · [My notes](www.ikbuilds.dev/blog/what-i-learned-at-kubecon/) |
+| 🎟️ | **KubeCon + CloudNativeCon NA 2026**, Salt Lake City, UT | Attendee · [My notes](https://ikbuilds.dev/blog/what-i-learned-at-kubecon/) |
 
 [![Watch the Midwest AWS Community Day talk](https://img.youtube.com/vi/fed6zlrWL6A/hqdefault.jpg)](https://youtube.com/watch?v=fed6zlrWL6A)
 
