@@ -4,7 +4,7 @@ $ whoami
 
 ## Hi, I'm Ik 👋
 
-**Java developer building in the cloud.** I write about Java, AWS and Kubernetes: what I'm learning, what breaks, and how I fix it.
+**Software engineer building in the cloud.** I write about Java, AWS and Kubernetes: what I'm learning, what breaks, and how I fix it.
 
 ```java
 public record Ik(
