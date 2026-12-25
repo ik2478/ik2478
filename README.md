@@ -1,7 +1,7 @@
 ```console
 $ whoami
 ```
-<img width="2560" height="800" alt="github-profile-header" src="https://github.com/user-attachments/assets/04dab2d2-a279-4909-8077-5f781b0ebb73" />
+<img width="2560" height="800" alt="github-profile-header" src="https://github.com/user-attachments/assets/85bc388f-b73a-4d4d-b4f0-f30aa6f1156b" />
 
 ## Hi, I'm Ik 👋
 
